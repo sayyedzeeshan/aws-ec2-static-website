@@ -30,3 +30,21 @@ echo "<html>
 <p>This website is hosted using EC2 User Data</p>
 </body>
 </html>" > /var/www/html/index.html
+
+## 📸 Screenshots
+
+### EC2 Instance
+![EC2](Screenshots/ec2-instance.png)
+### Security Group (Port 80)
+![Security](Screenshots/allowed-ports.png)
+### Website Output
+![Website](Screenshots/website-veiw.png)
+
+
+## 💡 What I Learned
+
+- How to launch and configure an EC2 instance  
+- Understanding of Security Groups and opening ports (HTTP - 80)  
+- Installing and managing Apache (httpd) web server  
+- Using Bash scripting for automation (user data)  
+- Hosting a static website on AWS  
